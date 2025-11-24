@@ -1,0 +1,22 @@
+[
+  {
+    "id": "3bd82445-09da-4590-81ed-7dfbcd334b12",
+    "url": "https://freetestdata.com/wp-content/uploads/2024/05/Ftd-20MB.mpeg",
+    "filename": "Ftd-20MB.mpeg",
+    "size": 21925888,
+    "downloaded": 21925888,
+    "status": "saved",
+    "progress": 100,
+    "createdAt": 1763974139445
+  },
+  {
+    "id": "41c552bb-7001-44f5-b2b1-08ba81071279",
+    "url": "https://freetestdata.com/wp-content/uploads/2024/05/Ftd-20MB.mpeg",
+    "filename": "Ftd-20MB.mpeg",
+    "size": 21925888,
+    "downloaded": 21925888,
+    "status": "completed",
+    "progress": 100,
+    "createdAt": 1763974582099
+  }
+]
